@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gelir/Gider Takip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Gelir/Gider Takip</h1>
+
+    <div class="ozet">
+      <div class="ozet-kart gelir">
+        <p>Toplam Gelir</p>
+        <h2 id="toplamGelir">₺0</h2>
+      </div>
+      <div class="ozet-kart gider">
+        <p>Toplam Gider</p>
+        <h2 id="toplamGider">₺0</h2>
+      </div>
+      <div class="ozet-kart bakiye">
+        <p>Bakiye</p>
+        <h2 id="bakiye">₺0</h2>
+      </div>
+    </div>
+
+    <div class="form-alan">
+      <h2>Yeni Ekle</h2>
+      <form id="islemForm">
+        <div class="form-grup">
+          <label for="aciklama">Açıklama</label>
+          <input type="text" id="aciklama" placeholder="Market, Maaş..." required>
+        </div>
+        <div class="form-grup">
+          <label for="tutar">Tutar</label>
+          <input type="number" id="tutar" placeholder="0" required>
+        </div>
+        <div class="form-grup">
+          <label for="kategori">Kategori</label>
+          <select id="kategori">
+            <option value="genel">Genel</option>
+            <option value="market">Market</option>
+            <option value="fatura">Fatura</option>
+            <option value="ulasim">Ulaşım</option>
+            <option value="saglik">Sağlık</option>
+            <option value="eglence">Eğlence</option>
+            <option value="maas">Maaş</option>
+            <option value="diger">Diğer</option>
+          </select>
+        </div>
+        <div class="form-grup">
+          <label for="tur">Tür</label>
+          <select id="tur">
+            <option value="gelir">Gelir</option>
+            <option value="gider">Gider</option>
+          </select>
+        </div>
+        <div class="form-grup">
+          <label for="tarih">Tarih</label>
+          <input type="date" id="tarih" required>
+        </div>
+        <button type="submit">Ekle</button>
+      </form>
+    </div>
+
+    <div class="filtre-alan">
+      <button class="filtre-btn aktif" onclick="filtrele('hepsi')">Hepsi</button>
+      <button class="filtre-btn" onclick="filtrele('gelir')">Gelirler</button>
+      <button class="filtre-btn" onclick="filtrele('gider')">Giderler</button>
+    </div>
+
+    <div class="liste-alan">
+      <h2>İşlemler</h2>
+      <ul id="islemListesi"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

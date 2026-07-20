@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0f0f0f;
+  color: #e2e2e2;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.ozet {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.ozet-kart {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #2a2a2a;
+}
+
+.ozet-kart p {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.ozet-kart h2 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.gelir h2 { color: #22c55e; }
+.gider h2 { color: #ef4444; }
+.bakiye h2 { color: #6366f1; }
+
+.form-alan {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.form-alan h2,
+.liste-alan h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.form-grup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-grup label {
+  font-size: 13px;
+  color: #888;
+  font-weight: 500;
+}
+
+.form-grup input,
+.form-grup select {
+  background-color: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e2e2e2;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-grup input:focus,
+.form-grup select:focus {
+  border-color: #6366f1;
+}
+
+button[type="submit"] {
+  width: 100%;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button[type="submit"]:hover {
+  background-color: #4f46e5;
+}
+
+.filtre-alan {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtre-btn {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: #888;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.filtre-btn:hover {
+  border-color: #6366f1;
+  color: #e2e2e2;
+}
+
+.filtre-btn.aktif {
+  background-color: #6366f1;
+  border-color: #6366f1;
+  color: white;
+}
+
+.liste-alan {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+#islemListesi {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.islem-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.islem-sol {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.islem-aciklama {
+  font-size: 14px;
+  color: #e2e2e2;
+}
+
+.islem-alt {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.kategori-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background-color: #2a2a2a;
+  color: #888;
+}
+
+.islem-tarih {
+  font-size: 12px;
+  color: #555;
+}
+
+.islem-sag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.islem-tutar {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.islem-tutar.gelir { color: #22c55e; }
+.islem-tutar.gider { color: #ef4444; }
+
+.sil-btn {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+}
+
+.sil-btn:hover {
+  color: #ef4444;
+}
+
+.bos-mesaj {
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+  padding: 20px;
+}
+
+input[type="date"] {
+  background-color: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e2e2e2;
+  font-size: 14px;
+  outline: none;
+  width: 100%;
+}
+
+input[type="date"]:focus {
+  border-color: #6366f1;
+}
